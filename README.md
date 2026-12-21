@@ -300,30 +300,65 @@
 
 ---
 
-## 🌐 Connect With Me
+
+<!-- ===================================== -->
+<!-- SRINIVASAN A - CYBER RED FOOTER       -->
+<!-- ===================================== -->
 
 <p align="center">
-  <a href="https://linkedin.com/in/srinivasan-a-412283312">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,30:4B0000,70:CC0000,100:FF0000&height=180&section=footer&animation=twinkling"
+    width="100%"
+    alt="Cyber Red Footer"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=25&duration=2200&pause=700&color=FF3030&center=true&vCenter=true&width=750&height=55&lines=MISSION+ACCOMPLISHED.;BUT+THE+JOURNEY+CONTINUES...;NEXT+LEVEL%3A+INNOVATION.;SEE+YOU+IN+THE+NEXT+BUILD."
+    alt="Cyber Closing Animation"
+  />
+</p>
+
+<p align="center">
+  <img
+    src="https://img.shields.io/badge/STATUS-ALWAYS%20BUILDING-FF0000?style=for-the-badge&logo=github&logoColor=white&labelColor=000000"
+    alt="Always Building"
+  />
+  <img
+    src="https://img.shields.io/badge/MINDSET-NEVER%20STOP%20LEARNING-990000?style=for-the-badge&logo=rocket&logoColor=white&labelColor=000000"
+    alt="Never Stop Learning"
+  />
+</p>
+
+<p align="center">
   <a href="https://github.com/SRINIVASANashok">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+    <img src="https://img.shields.io/badge/EXPLORE%20MY%20CODE-000000?style=for-the-badge&logo=github&logoColor=FF3030&labelColor=000000" />
   </a>
-  <a href="https://instagram.com/i__am__srini">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://linkedin.com/in/srinivasan-a-412283312">
+    <img src="https://img.shields.io/badge/CONNECT%20WITH%20ME-000000?style=for-the-badge&logo=linkedin&logoColor=FF3030&labelColor=000000" />
   </a>
 </p>
 
----
-
 <p align="center">
-  <b>💡 Learn. Build. Innovate. Repeat.</b>
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=15&pause=1200&color=FFFFFF&center=true&vCenter=true&width=650&lines=CODE+IS+MY+TOOL.;INNOVATION+IS+MY+GOAL.;THE+FUTURE+IS+MY+NEXT+PROJECT."
+    alt="Developer Mindset"
+  />
 </p>
 
 <p align="center">
-  Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+  <b>━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━</b>
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
+  <sub>© 2026 SRINIVASAN A | ENGINEERED WITH PASSION ⚡</sub>
+</p>
+
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0000,50:650000,100:000000&height=100&section=footer"
+    width="100%"
+    alt="Final Red Wave"
+  />
 </p>
