@@ -1,88 +1,164 @@
-<div align="center">
-  <img src="./assets/manga-hero.svg" width="100%" alt="Srinivasan A — manga developer profile">
-</div>
 
-<div align="center">
+<!-- ===================================================== -->
+<!--                 SRINIVASAN A                           -->
+<!-- ===================================================== -->
 
-`FULL STACK DEVELOPER` · `AI BUILDER` · `CSE`
+<h1 align="center">Hi 👋, I'm Srinivasan A</h1>
 
-**Building practical web applications, AI experiences and creative interfaces.**
+<h3 align="center">
+  Full-Stack Developer | Project Developer | Tech Enthusiast
+</h3>
 
-[Portfolio](https://e-portfoliosrinivasan.vercel.app/) · [GitHub](https://github.com/SRINIVASANashok) · `madarasrini@gmail.com`
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Full-Stack+Web+Developer;Exploring+AI+%26+Emerging+Technologies;Always+Learning+Something+New" alt="Typing SVG" />
+</p>
 
-</div>
-
----
-
-## 02 — `SKILL SETS`
-
-<div align="center">
-
-`JavaScript` `TypeScript` `React` `Next.js` `Node.js` `Express` `Python`
-
-`HTML` `CSS` `Gemini API` `Artificial Intelligence` `Machine Learning`
-
-`Git` `GitHub` `Vercel` `VS Code` `Google AI Studio` `Figma`
-
-</div>
-
----
-
-<div align="center">
-  <img src="./assets/manga-projects.svg" width="100%" alt="Selected projects">
-</div>
-
-### Selected repositories
-
-- **APEX-HQ** — centralized crime monitoring and image-analysis project.
-- **RJ Boutique** — AI-powered e-commerce platform with admin, chatbot and recommendation features.
-- **Fraud Detection with AI** — AI-based fraud/spam detection project.
-- **NeuroLearn** — AI learning / hackathon project.
-- **MedAIton** — healthcare-focused hackathon project.
-- **e-portfolio** — 3D interactive developer portfolio.
-
----
-
-## 04 — `CURRENTLY`
-
-<div align="center">
-  <img src="./assets/learning-progress.svg" width="100%" alt="Current learning and build progress">
-</div>
-
-▸ Building AI-powered applications  
-▸ Improving full-stack architecture  
-▸ Exploring intelligent automation  
-▸ Experimenting with creative web experiences  
-▸ Turning hackathon ideas into real products
-
-## 05 — `GITHUB ACTIVITY`
-
-<div align="center">
+<p align="center">
   <a href="https://github.com/SRINIVASANashok">
-    <img src="https://ghchart.rshah.org/000000/SRINIVASANashok" width="100%" alt="Srinivasan A's real GitHub contribution calendar">
+    <img src="https://komarev.com/ghpvc/?username=SRINIVASANashok&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
   </a>
-
-  <br>
-
-  <a href="https://github.com/SRINIVASANashok?tab=overview">View my real GitHub activity →</a>
-</div>
+  <img src="https://img.shields.io/github/followers/SRINIVASANashok?label=Followers&style=flat&color=blue" alt="GitHub followers" />
+</p>
 
 ---
 
-## 06 — `PHILOSOPHY`
+## 👨‍💻 About Me
 
-<div align="center">
+- 🎓 B.Tech Computer Science and Engineering student at **SRM Institute of Science and Technology, Tiruchirappalli**.
+- 💻 Interested in **Full-Stack Web Development, Software Development, and AI-powered applications**.
+- 🚀 Passionate about transforming ideas into practical, user-friendly digital solutions.
+- 🧠 Constantly improving my programming, problem-solving, and development skills.
+- 🏆 Hackathon finalist and project developer.
+- 🔬 Exploring innovative technologies and building real-world projects.
+- 🤝 Open to collaboration, internships, and opportunities to learn and grow.
 
-```text
-LEARN → BUILD → BREAK → DEBUG → IMPROVE → DEPLOY
-```
-
-### `「 DON'T JUST WRITE CODE. BUILD SOMETHING THAT MATTERS. 」`
-
-</div>
+**My goal:** To build meaningful technology that solves real-world problems.
 
 ---
 
-<div align="center">
-  <img src="./assets/manga-footer.jpg" width="100%" alt="Thank you — next chapter">
-</div>
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+</p>
+
+### Frontend Development
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+</p>
+
+### Database & Backend
+<p>
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+</p>
+
+### Tools & Platforms
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+</p>
+
+---
+
+## 🚀 Featured Projects
+
+<p align="center">
+  <a href="https://github.com/SRINIVASANashok/MedAIton-final">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=MedAIton-final&theme=tokyonight" alt="MedAIton Final" />
+  </a>
+  <a href="https://github.com/SRINIVASANashok/NeuroLearn">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=NeuroLearn&theme=tokyonight" alt="NeuroLearn" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SRINIVASANashok/rj-boutique-ecommerce">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=rj-boutique-ecommerce&theme=tokyonight" alt="RJ Boutique Ecommerce" />
+  </a>
+  <a href="https://github.com/SRINIVASANashok/fraud-detection-with-AI">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=fraud-detection-with-AI&theme=tokyonight" alt="Fraud Detection with AI" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SRINIVASANashok/Online-Student-profile-">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=Online-Student-profile-&theme=tokyonight" alt="Online Student Profile" />
+  </a>
+  <a href="https://github.com/SRINIVASANashok/task-2">
+    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=task-2&theme=tokyonight" alt="Gradebook ReactJS" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/SRINIVASANashok?tab=repositories">
+    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+</p>
+
+---
+
+## 🏆 Achievements & Highlights
+
+- 🥇 **MedAIthon 2026 – Code 4 Cure:** Top 10 finalist with Team ReactRx; received a Special Mention Award and ₹5,000 cash prize.
+- 🚀 **OpenEnv Hackathon × Scaler:** Finalist with Team D3CDRS, among the top 800 teams out of 31,000+ registered teams.
+- 💻 Participated in technical projects, hackathons, and collaborative development activities.
+- 📜 Completed learning programs including Claude 101 and Introduction to Agent Skills.
+
+---
+
+## 💼 Experience
+
+- **Super Duper Techno** – Research & Development Specialist / Project Developer.
+- **Unlox** – Data Analytics Internship.
+- **Sai Infotech Solutions** – Web / Full-Stack Development Internship.
+- **Edufyi Tech Solutions** – Full-Stack Web Development Internship.
+
+---
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SRINIVASANashok&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
+  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SRINIVASANashok&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=SRINIVASANashok&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="center">
+  <a href="https://linkedin.com/in/srinivasan-a-412283312">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://github.com/SRINIVASANashok">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="https://instagram.com/i__am__srini">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</p>
+
+---
+
+<p align="center">
+  <b>💡 Learn. Build. Innovate. Repeat.</b>
+</p>
+
+<p align="center">
+  Thanks for visiting my profile! Feel free to explore my repositories and connect with me.
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=100&section=footer" width="100%" />
+</p>
