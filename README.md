@@ -1,16 +1,16 @@
-
-<!-- ===================================================== -->
-<!--                 SRINIVASAN A                           -->
-<!-- ===================================================== -->
-
-<h1 align="center">Hi 👋, I'm Srinivasan A</h1>
-
-<h3 align="center">
-  Full-Stack Developer | Project Developer | Tech Enthusiast
-</h3>
+<p align="center">
+  <img
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:8B0000,100:FF0000&height=220&section=header&text=Srinivasan%20A&fontSize=55&fontColor=ffffff&fontAlignY=38&desc=Full%20Stack%20Developer%20%7C%20AI%20Enthusiast&descAlignY=60&animation=fadeIn"
+    width="100%"
+    alt="Srinivasan A - Full Stack Developer"
+  />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&pause=1000&color=00BFFF&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Reality;Full-Stack+Web+Developer;Exploring+AI+%26+Emerging+Technologies;Always+Learning+Something+New" alt="Typing SVG" />
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF3030&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Srinivasan+A;Full+Stack+Developer;AI+%26+Technology+Enthusiast;Building+Projects+That+Solve+Real+Problems"
+    alt="Animated introduction"
+  />
 </p>
 
 <p align="center">
