@@ -80,34 +80,60 @@
 
 ---
 
-## 🛠️ Technical Skills
+<!-- TECHNICAL SKILLS -->
+<h2 align="center">⚡ TECHNICAL SKILLS & TECHNOLOGIES</h2>
 
-### Programming Languages
-<p>
-  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF3030&center=true&vCenter=true&width=650&lines=My+Technology+Stack;Always+Learning+New+Technologies;Building+With+Code+%26+Creativity"
+    alt="Technical Skills Animation"
+  />
 </p>
 
-### Frontend Development
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+<!-- PROGRAMMING LANGUAGES -->
+<h3 align="center">💻 Programming Languages</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=java,c,cpp&theme=dark" alt="Java, C and C++"/>
 </p>
 
-### Database & Backend
-<p>
-  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+<!-- FRONTEND DEVELOPMENT -->
+<h3 align="center">🎨 Frontend Development</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css&theme=dark" alt="HTML and CSS"/>
 </p>
 
-### Tools & Platforms
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+<!-- DATABASE -->
+<h3 align="center">🗄️ Database & Backend Services</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=mysql,supabase&theme=dark" alt="MySQL and Supabase"/>
 </p>
+
+<!-- DEVELOPMENT TOOLS -->
+<h3 align="center">🛠️ Development Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vscode,github&theme=dark" alt="VS Code and GitHub"/>
+</p>
+
+<!-- HARDWARE & EMBEDDED SYSTEMS -->
+<h3 align="center">🔌 Hardware & Embedded Systems</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=arduino&theme=dark" alt="Arduino"/>
+</p>
+
+<!-- ANIMATED DIVIDER -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,20&height=3&section=footer" width="85%" alt="Red divider"/>
+</p>
+
+<p align="center">
+  <strong>⚡ LEARN • BUILD • INNOVATE • REPEAT ⚡</strong>
+</p>
+
 
 ---
 
