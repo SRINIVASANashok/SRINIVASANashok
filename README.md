@@ -11,13 +11,31 @@
     src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF3030&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Srinivasan+A;Full+Stack+Developer;AI+%26+Technology+Enthusiast;Building+Projects+That+Solve+Real+Problems"
     alt="Animated introduction"
   />
+
+<p align="center">
+  <img src="assets/header.svg" width="100%" alt="Srinivasan A Header"/>
 </p>
 
 <p align="center">
   <a href="https://github.com/SRINIVASANashok">
-    <img src="https://komarev.com/ghpvc/?username=SRINIVASANashok&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=EF4444&center=true&vCenter=true&width=700&height=50&lines=Hi+there!+I'm+Srinivasan+A+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%92%BB;Computer+Science+Engineering+Student+%F0%9F%8E%93;AI+%26+Data+Science+Enthusiast+%F0%9F%A4%96;Building+Ideas+Into+Real-World+Solutions+%E2%9A%A1" alt="Typing SVG"/>
   </a>
-  <img src="https://img.shields.io/github/followers/SRINIVASANashok?label=Followers&style=flat&color=blue" alt="GitHub followers" />
+</p>
+
+<p align="center">
+  <a href="https://linkedin.com/in/srinivasan-a-412283312">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-DC2626?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0a"/>
+  </a>
+  <a href="https://github.com/SRINIVASANashok">
+    <img src="https://img.shields.io/badge/GitHub-Follow-DC2626?style=for-the-badge&logo=github&logoColor=white&labelColor=0a0a0a"/>
+  </a>
+  <a href="https://instagram.com/i__am__srini">
+    <img src="https://img.shields.io/badge/Instagram-Follow-DC2626?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0a0a"/>
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=SRINIVASANashok&label=PROFILE+VIEWS&color=dc2626&style=for-the-badge"/>
 </p>
 
 ---
