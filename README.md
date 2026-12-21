@@ -67,38 +67,64 @@
 
 ---
 
-## 🚀 Featured Projects
+
+<h2 align="center">🚀 My Featured Repositories</h2>
 
 <p align="center">
-  <a href="https://github.com/SRINIVASANashok/MedAIton-final">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=MedAIton-final&theme=tokyonight" alt="MedAIton Final" />
-  </a>
-  <a href="https://github.com/SRINIVASANashok/NeuroLearn">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=NeuroLearn&theme=tokyonight" alt="NeuroLearn" />
-  </a>
+  A collection of my projects, experiments,
+  and development work.
 </p>
 
-<p align="center">
-  <a href="https://github.com/SRINIVASANashok/rj-boutique-ecommerce">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=rj-boutique-ecommerce&theme=tokyonight" alt="RJ Boutique Ecommerce" />
-  </a>
-  <a href="https://github.com/SRINIVASANashok/fraud-detection-with-AI">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=fraud-detection-with-AI&theme=tokyonight" alt="Fraud Detection with AI" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/SRINIVASANashok/MedAIton-final">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=MedAIton-final&theme=dark&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444"
+        width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/SRINIVASANashok/NeuroLearn">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=NeuroLearn&theme=dark&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444"
+        width="100%" />
+      </a>
+    </td>
+  </tr>
 
-<p align="center">
-  <a href="https://github.com/SRINIVASANashok/Online-Student-profile-">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=Online-Student-profile-&theme=tokyonight" alt="Online Student Profile" />
-  </a>
-  <a href="https://github.com/SRINIVASANashok/task-2">
-    <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=task-2&theme=tokyonight" alt="Gradebook ReactJS" />
-  </a>
-</p>
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/SRINIVASANashok/rj-boutique-ecommerce">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=rj-boutique-ecommerce&theme=dark&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444"
+        width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/SRINIVASANashok/fraud-detection-with-AI">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=fraud-detection-with-AI&theme=dark&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444"
+        width="100%" />
+      </a>
+    </td>
+  </tr>
+
+  <tr>
+    <td width="50%">
+      <a href="https://github.com/SRINIVASANashok/Online-Student-profile-">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=Online-Student-profile-&theme=dark&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444"
+        width="100%" />
+      </a>
+    </td>
+    <td width="50%">
+      <a href="https://github.com/SRINIVASANashok/task-2">
+        <img src="https://github-readme-stats.vercel.app/api/pin/?username=SRINIVASANashok&repo=task-2&theme=dark&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444"
+        width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center">
   <a href="https://github.com/SRINIVASANashok?tab=repositories">
-    <img src="https://img.shields.io/badge/Explore_All_Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://img.shields.io/badge/Explore%20All%20Repositories-DC2626?style=for-the-badge&logo=github&logoColor=white" />
   </a>
 </p>
 
@@ -122,15 +148,19 @@
 
 ---
 
-## 📊 GitHub Statistics
+<h2 align="center">📊 GitHub Analytics & Activity</h2>
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SRINIVASANashok&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SRINIVASANashok&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img src="https://github-readme-stats.vercel.app/api?username=SRINIVASANashok&show_icons=true&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&icon_color=ef4444&border_color=ef4444&rank_icon=github" width="48%" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SRINIVASANashok&layout=compact&bg_color=0a0a0a&title_color=ef4444&text_color=f3f4f6&border_color=ef4444" width="48%" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=SRINIVASANashok&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=SRINIVASANashok&theme=dark&background=0a0a0a&ring=ef4444&fire=ef4444&currStreakLabel=ef4444" width="70%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" width="100%" />
 </p>
 
 ---
