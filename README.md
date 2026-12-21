@@ -12,9 +12,6 @@
     alt="Animated introduction"
   />
 
-<p align="center">
-  <img src="assets/header.svg" width="100%" alt="Srinivasan A Header"/>
-</p>
 
 <p align="center">
   <a href="https://github.com/SRINIVASANashok">
