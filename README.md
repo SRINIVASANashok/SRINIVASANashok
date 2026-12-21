@@ -185,10 +185,85 @@
 
 ## 💼 Experience
 
-- **Super Duper Techno** – Research & Development Specialist / Project Developer.
-- **Unlox** – Data Analytics Internship.
-- **Sai Infotech Solutions** – Web / Full-Stack Development Internship.
-- **Edufyi Tech Solutions** – Full-Stack Web Development Internship.
+<!-- PROFESSIONAL JOURNEY -->
+<h2 align="center">💼 PROFESSIONAL JOURNEY</h2>
+
+<p align="center">
+  <img
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=FF3030&center=true&vCenter=true&width=600&lines=Learning+by+Building;Growing+Through+Experience;Turning+Ideas+Into+Technology"
+    alt="Professional Journey Animation"
+  />
+</p>
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/EXPERIENCE-RESEARCH%20%26%20DEVELOPMENT-red?style=for-the-badge&logo=target&logoColor=white" />
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔴 Super Duper Techno</h3>
+
+<strong>Research & Development Specialist</strong>
+
+<em>Project Developer</em>
+
+- Research-driven project development.
+- Exploring innovative technology solutions.
+- Building practical, real-world projects.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🔴 Edufyi Tech Solutions</h3>
+
+<strong>Full Stack Web Development Intern</strong>
+
+<em>2 Months</em>
+
+- Hands-on full-stack development.
+- Worked on industry-oriented problem statements.
+- Improved frontend and backend development skills.
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>🔴 Sai Infotech Solutions</h3>
+
+<strong>Web Development Intern</strong>
+
+- Practical web development experience.
+- Worked with web technologies.
+- Strengthened development fundamentals.
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🔴 Unlox</h3>
+
+<strong>Data Analytics Intern</strong>
+
+- Explored data analytics concepts.
+- Developed analytical and problem-solving skills.
+- Learned practical data-driven approaches.
+
+</td>
+</tr>
+</table>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=FF0000&height=3&section=footer" width="85%" alt="Red divider"/>
+</p>
+
+<p align="center">
+  <strong>⚡ LEARN • BUILD • INNOVATE • REPEAT ⚡</strong>
+</p>
 
 ---
 
