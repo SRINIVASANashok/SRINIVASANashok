@@ -22,17 +22,43 @@
 
 ---
 
-## 👨‍💻 About Me
+<h2 align="center">👨‍💻 About Me</h2>
 
-- 🎓 B.Tech Computer Science and Engineering student at **SRM Institute of Science and Technology, Tiruchirappalli**.
-- 💻 Interested in **Full-Stack Web Development, Software Development, and AI-powered applications**.
-- 🚀 Passionate about transforming ideas into practical, user-friendly digital solutions.
-- 🧠 Constantly improving my programming, problem-solving, and development skills.
-- 🏆 Hackathon finalist and project developer.
-- 🔬 Exploring innovative technologies and building real-world projects.
-- 🤝 Open to collaboration, internships, and opportunities to learn and grow.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=F87171&center=true&vCenter=true&width=650&height=30&lines=Driven+by+curiosity.+Building+for+impact.;Learning%2C+Developing+and+Innovating+Every+Day."/>
+</p>
 
-**My goal:** To build meaningful technology that solves real-world problems.
+<p align="center">
+  <img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="340" alt="Developer Coding"/>
+</p>
+
+<p align="center">
+  Hey! I'm <b>Srinivasan A</b>, a Computer Science Engineering student at
+  <b>SRM Institute of Science and Technology</b>, passionate about
+  software development, emerging technologies and problem-solving.
+</p>
+
+<p align="center">
+  I enjoy developing full-stack applications, exploring Artificial
+  Intelligence, working on innovative projects and participating
+  in hackathons. My goal is to transform ideas into practical
+  technology solutions that create real-world impact.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Status-Building%20%26%20Learning-111111?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Focus-Full%20Stack%20Development-DC2626?style=flat-square"/>
+  <img src="https://img.shields.io/badge/Interest-AI%20%26%20Innovation-111111?style=flat-square"/>
+</p>
+
+<p align="center">
+  <b>Currently Exploring:</b> Java, C++, React, Spring Boot,
+  MongoDB, SQL and AI-powered applications.
+</p>
+
+<p align="center">
+  <i>"Don't just learn technology. Build something meaningful with it."</i>
+</p>
 
 ---
 
