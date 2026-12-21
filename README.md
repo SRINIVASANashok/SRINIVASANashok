@@ -7,13 +7,6 @@
 </p>
 
 <p align="center">
-  <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FF3030&center=true&vCenter=true&width=650&lines=Hello%2C+I'm+Srinivasan+A;Full+Stack+Developer;AI+%26+Technology+Enthusiast;Building+Projects+That+Solve+Real+Problems"
-    alt="Animated introduction"
-  />
-
-
-<p align="center">
   <a href="https://github.com/SRINIVASANashok">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=1000&color=EF4444&center=true&vCenter=true&width=700&height=50&lines=Hi+there!+I'm+Srinivasan+A+%F0%9F%91%8B;Full-Stack+Developer+%F0%9F%92%BB;Computer+Science+Engineering+Student+%F0%9F%8E%93;AI+%26+Data+Science+Enthusiast+%F0%9F%A4%96;Building+Ideas+Into+Real-World+Solutions+%E2%9A%A1" alt="Typing SVG"/>
   </a>
